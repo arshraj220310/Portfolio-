@@ -2,6 +2,6 @@
   "projectId": "e8429326-c134-4ada-a923-7f8b71734936",
   "createdAt": 1771762020888,
   "version": "1.0",
-  "startupCommands": [],
+  "startupCommands": ["npx serve . -p 3000"],
   "templateId": "any"
 }
